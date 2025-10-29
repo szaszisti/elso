@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="hu">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Pódium</title>
+    <style>
+        body {
+            background: #f0f0f0;
+            font-family: Arial, sans-serif;
+            text-align: center;
+            margin-top: 50px;
+        }
+
+        .podium {
+            display: flex;
+            justify-content: center;
+            align-items: flex-end;
+            gap: 20px;
+            height: 250px;
+        }
+
+        .box {
+            width: 120px;
+            text-align: center;
+            color: white;
+            font-weight: bold;
+            border-radius: 6px 6px 0 0;
+            transition: height 2s;
+            /* <<< fontos rész */
+        }
+
+        .gold {
+            background-color: gold;
+            height: 160px;
+        }
+
+        .silver {
+            background-color: silver;
+            height: 120px;
+        }
+
+        .bronze {
+            background-color: #cd7f32;
+            height: 100px;
+        }
+
+        /* Ha fölé viszed az egeret */
+        .box:hover {
+            height: 220px;
+            /* lassan megnő 2 mp alatt */
+        }
+
+        .label {
+            margin-top: 10px;
+            color: #333;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Díjkiosztó Pódium</h1>
+
+    <div class="podium">
+        <div class="box silver">2. hely</div>
+        <div class="box gold">1. hely</div>
+        <div class="box bronze">3. hely</div>
+    </div>
+</body>
+
+</html>
